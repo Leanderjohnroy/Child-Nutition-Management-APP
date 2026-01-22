@@ -1,38 +1,1175 @@
-.App {
+/* Login Page Styling */
+.login-container {
+  background: rgb(255, 255, 255);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  width: 350px;
   text-align: center;
+  margin: auto;
+  margin-top: 100px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.loginhead {
+  font-size: 24px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.loginbut {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.password-container {
+  position: relative;
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+}
+
+.loginbut {
+  width: 100%;
+  padding-right: 40px; /* Space for the eye icon */
+}
+
+.password-toggle-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+
+.loginbutton {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.loginbutton:hover {
+  background: #0056b3;
+}
+
+.loginbutton1 {
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  width: 20%;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.loginbutton1:hover {
+  background: #218838;
+}
+
+/* ------------------------------------------------------------------------ */
+
+/* Signin Page Styling */
+.signin-container {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  width: 350px;
+  text-align: center;
+  margin: auto;
+  margin-top: 100px;
+}
+
+.signinput {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.signinbutton {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.signinbutton:hover {
+  background: #0056b3;
+}
+
+.position-relative {
+  position: relative;
+}
+
+.password-toggle-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #6c757d;
+}
+
+
+/* ------------------------------------------------------------------------ */
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+/* General Navbar Styling */
+.Homebar {
+  background-color: #007bff !important;  /* Blue background */
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Distributes items evenly */
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Navbar brand (logo or title) */
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+/* Navbar items in a straight line */
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* Adds spacing between items */
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffdd57 !important; /* Yellow hover effect */
+}
+
+/* Dropdown Menu */
+.navbar-nav .nav-item .dropdown-menu {
+  background: white;
+  border-radius: 5px;
+}
+
+.navbar-nav .nav-item .dropdown-item:hover {
+  background: #007bff;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+/* Responsive Design */
+@media (max-width: 768px) {
+  .Homebar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+
+/* Form Styling */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+input.loginbut {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Card Styling */
+.card {
+  width: 300px;
+  margin: 20px auto;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 16px;
+  color: #555;
+}
+
+.card button {
+  width: 100%;
+  background: #dc3545;
+}
+
+.card button:hover {
+  background: #c82333;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar-nav {
+    text-align: center;
   }
-  to {
-    transform: rotate(360deg);
+
+  form {
+    max-width: 100%;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+/* ------------------------------------------------------------------------ */
+
+/* Home Navbar */
+.Homebar {
+  background: #007bff;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.Homebar h1 {
+  color: white;
+  font-size: 24px;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #007bff;
+  padding: 10px 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 15px;
+}
+
+.navbar a:hover {
+  background: white;
+  color: #007bff;
+  border-radius: 5px;
+}
+
+/* Form Styling */
+.loginbut {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #218838;
+}
+
+/* Card Styling */
+.card {
+  margin: 20px auto;
+  width: 80%;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.card p {
+  font-size: 18px;
+  color: #333;
+}
+
+
+/* ---------About-------- */
+
+
+/* General Page Styling */
+.about-container {
+    max-width: 80%;
+    margin: 0 auto;
+    padding: 40px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading Styling */
+.about-container h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #000000;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.about-container h2 {
+    color: #007bff;
+    font-size: 2rem;
+    margin-top: 30px;
+    text-transform: uppercase;
+    border-bottom: 3px solid #007bff;
+    padding-bottom: 5px;
+    width: fit-content;
+}
+
+/* Paragraph Styling */
+.about-container p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* Highlighted Features */
+.about-container p strong {
+    color: #ff5722;
+    font-weight: bold;
+}
+
+/* Features List */
+.about-container ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.about-container ul li {
+    font-size: 1.2rem;
+    padding: 10px 0;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-container ul li::before {
+    content: "✔";
+    color: #28a745;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Section Background */
+.feature-section {
+    background: linear-gradient(135deg, #ffcc33, #ff5733);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin: 20px 0;
+    text-align: center;
+}
+
+/* Call-to-Action */
+.call-to-action {
+    text-align: center;
+    padding: 20px;
+    background: #007bff;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-top: 30px;
+    transition: 0.3s ease-in-out;
+}
+
+.call-to-action:hover {
+    background: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-container {
+        max-width: 95%;
+        padding: 20px;
+    }
+
+    .about-container h1 {
+        font-size: 2rem;
+    }
+
+    .about-container h2 {
+        font-size: 1.8rem;
+    }
+
+    .about-container p {
+        font-size: 1rem;
+    }
+}
+
+
+
+/* ------------------------------ */
+
+/* General Reset */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f6f8;
+}
+
+/* Responsive container */
+.food-container {
+  
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  gap: 2rem;
+}
+
+.food-list {
+  margin-bottom: 1rem;
+
+}
+
+.container {
+  
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+/* Food Cards Grid */
+.food-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+/* Individual Card */
+.card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+  background-color: #ffffff;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  text-transform: capitalize;
+}
+
+.card-text p {
+  margin: 0.2rem 0;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Button styles */
+.card button {
+  margin: 0.3rem;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  font-weight: bold;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.card button:hover {
+  background-color: #0a58ca;
+}
+
+.card button:nth-child(2) {
+  background-color: #f0f0f0;
+  color: #333;
+  cursor: default;
+}
+
+
+/* Navbar adjustments */
+.navbar {
+  background-color: #ffffff !important;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.05);
+  padding: 0.5rem 1rem;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+}
+
+.navbar-nav1 {
+  display: flex;
+  align-items:flex-end;
+  justify-content: flex-end;
+}
+
+
+
+.nav-link {
+  font-weight: 500;
+  color: #0d6efd !important;
+  margin-right: 1rem;
+}
+
+input[type="checkbox"] {
+  margin-left: 10px;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* Responsive tweaks */
+@media screen and (max-width: 768px) {
+  .card-title {
+    font-size: 1rem;
+  }
+
+  .card-text p {
+    font-size: 0.85rem;
+  }
+
+  .navbar .nav-link {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .food-card {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    margin: auto;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar {
+    padding: 0.5rem;
+  }
+
+  .nav-link {
+    margin-bottom: 0.5rem;
+  }
+}
+
+/* Navbar Button Styles */
+.navbar .nav-link {
+  background-color: #e8f0fe;
+  color: #0d6efd !important;
+  font-weight: 500;
+  border-radius: 50px;
+  padding: 6px 16px;
+  margin: 0 6px;
+  transition: all 0.2s ease-in-out;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.navbar .nav-link:hover {
+  background-color: #cfe2ff;
+  color: #084298 !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link.selected {
+  background-color: #0d6efd;
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+/* Veg Checkbox Label */
+.navbar label {
+  margin-left: 1rem;
+  font-weight: 500;
+  color: #333;
+}
+
+
+/* ------------------PROFILE----------------- */
+
+/* .profile-container {
+  padding: 0px;
+  width: 95%;
+  margin-left: 20px;
+}
+
+.parent-card {
+  width: 100%;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.child-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.child-card {
+  padding: 15px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.child-card:hover {
+  transform: scale(1.05);
+} */
+
+
+/* ----------HOME-------------- */
+
+.home-container {
+  padding: 20px;
+  margin: 10px 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.add-button {
+  background-color: #28a745;
+  width: 120px;
+  border: none;
+  padding: 10px 15px;
+  font-size: 16px;
+}
+
+.add-child-form {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.child-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.child-card {
+  padding: 15px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.child-card:hover {
+  transform: scale(1.05);
+}
+
+/* --------Nav---------------- */
+
+
+.brand-title {
+  font-weight: bold;
+  font-size: 25px;
+  color: #000000;
+}
+
+
+/* --------------------------------------- */
+
+
+.progress-wrapper {
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 20px;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #28a745; /* Green */
+  transition: width 0.5s ease-in-out;
+}
+
+.progress-percentage {
+  display: block;
+  text-align: center;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+
+/* --------------------------- */
+
+.container {
+  max-width: 100%;
+  padding: 0 15px;
+  margin: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+button, input {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  h1, h2, h3 {
+    font-size: 1.5rem;
+  }
+
+  .login-container,
+  .signin-container,
+  .card {
+    width: 90% !important;
+  }
+
+  .navbar-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .food-list {
+    grid-template-columns: repeat(1, 1fr) !important;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .add-button {
+    width: 100%;
+  }
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+
+.login-container, .signin-container {
+  width: 100%;
+  max-width: 350px;
+  padding: 30px;
+  margin: 60px auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+
+.profile-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  width: 100%;
+  padding: 20px;
+}
+
+.child-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar-nav {
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1f3f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Container Utility */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  background: #007bff;
+  padding: 15px 20px;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  background: #fff;
+  color: #007bff;
+  border-radius: 5px;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar a {
+    width: 100%;
+  }
+}
+
+.form-container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+.form-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  transition: background 0.3s ease;
+  margin-top: 10px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  text-align: center;
+}
+
+.card:hover {
+  transform: scale(1.02);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.card-text {
+  color: #555;
+}
+
+
+@media (max-width: 768px) {
+  .card-container,
+  .food-list,
+  .child-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .header,
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .add-button {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .form-container {
+    width: 90%;
+    padding: 20px;
+  }
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+input:focus, button:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 3px rgba(0,123,255,0.25);
+}
+
+
+/* ---------------profile----------------- */
+
+/* General Card Container */
+.card-container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  /* flex-direction: column; */
+  /* align-items: center; */
+  gap: 20px;
+}
+
+/* Parent Card */
+.parent-card {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.parent-card:hover {
+  transform: translateY(-5px);
+}
+
+.child-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+}
+
+.child-card {
+  background: white;
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  /* flex-direction: column; */
+  align-items: center;
+}
+
+
+.child-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Card Titles */
+.parent-card .card-title,
+.child-card .card-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Card Text */
+.parent-card .card-text p,
+.child-card .card-text p {
+  font-size: 1rem;
+  color: #666;
+  margin: 5px 0;
+}
+
+/* Buttons */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin: 5px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+/* Edit Button */
+button:first-child {
+  background: #007bff;
+  color: white;
+}
+
+/* Delete Button */
+button:last-child {
+  background: #dc3545;
+  color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .child-grid {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .child-card {
+    width: 90%;
   }
 }
